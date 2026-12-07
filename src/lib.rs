@@ -88,6 +88,17 @@ pub fn plan<F: Fn(&str) -> String>(
     Ok(ops)
 }
 
+// Keep struct for API compatibility
+pub struct BulkRenamer;
+impl BulkRenamer {
+    pub fn rename_replace(original: &str, pattern: &str, replacement: &str) -> String {
+        rename_replace(original, pattern, replacement)
+    }
+    pub fn add_prefix_suffix(original: &str, prefix: &str, suffix: &str) -> String {
+        add_prefix_suffix(original, prefix, suffix)
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -120,16 +131,5 @@ mod tests {
         let ops = plan(&files, |f| f.to_uppercase()).unwrap();
         assert_eq!(ops.len(), 2);
         assert_eq!(ops[0].to, "A.TXT");
-    }
-}
-
-// Keep struct for API compatibility
-pub struct BulkRenamer;
-impl BulkRenamer {
-    pub fn rename_replace(original: &str, pattern: &str, replacement: &str) -> String {
-        rename_replace(original, pattern, replacement)
-    }
-    pub fn add_prefix_suffix(original: &str, prefix: &str, suffix: &str) -> String {
-        add_prefix_suffix(original, prefix, suffix)
     }
 }
