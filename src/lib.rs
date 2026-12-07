@@ -69,7 +69,10 @@ pub fn to_title(name: &str) -> String {
 /// Build a dry-run plan for a list of filenames.
 /// `transform` maps each name to its candidate new name.
 /// Returns Err on collisions (duplicate targets) — fail-fast.
-pub fn plan<F: Fn(&str) -> String>(files: &[String], transform: F) -> Result<Vec<RenameOp>, RenameError> {
+pub fn plan<F: Fn(&str) -> String>(
+    files: &[String],
+    transform: F,
+) -> Result<Vec<RenameOp>, RenameError> {
     let mut ops = Vec::with_capacity(files.len());
     let mut seen: std::collections::HashSet<String> = std::collections::HashSet::new();
     for f in files {
@@ -77,7 +80,10 @@ pub fn plan<F: Fn(&str) -> String>(files: &[String], transform: F) -> Result<Vec
         if !seen.insert(to.clone()) {
             return Err(RenameError::Collision(to));
         }
-        ops.push(RenameOp { from: f.clone(), to });
+        ops.push(RenameOp {
+            from: f.clone(),
+            to,
+        });
     }
     Ok(ops)
 }
