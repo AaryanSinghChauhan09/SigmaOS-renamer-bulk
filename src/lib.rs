@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-renamer-bulk — bulk file rename engine (Mint `bulky` parity).
 //!
 //! Rename operations on filename lists: literal/regex-lite find-replace,

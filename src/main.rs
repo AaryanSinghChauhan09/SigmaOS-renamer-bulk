@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-renamer-bulk CLI — batch file renaming with dry-run planning.
 //!
 //! Usage: sigmaos-renamer-bulk <dir> [--apply] <op> [args]
