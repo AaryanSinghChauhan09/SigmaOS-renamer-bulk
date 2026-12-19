@@ -1,6 +1,6 @@
 ---
 name: sigmaos-renamer-bulk-maintenance
-description: Maintain SigmaOS-renamer-bulk (system): Bulk regex renamer with live preview
+description: "Maintain SigmaOS-renamer-bulk (system): Bulk regex renamer with live preview"
 ---
 
 # SigmaOS-renamer-bulk Maintenance & Parity Skill
