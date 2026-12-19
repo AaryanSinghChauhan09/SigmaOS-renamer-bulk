@@ -1,47 +1,30 @@
 # SigmaOS-renamer-bulk Component Wiki
 
-## Overview
-SigmaOS-renamer-bulk provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+Bulk regex renamer with live preview
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-renamer-bulk Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-renamer-bulk Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-renamer-bulk Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-renamer-bulk APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-renamer-bulk extensions**: Use composition patterns for extensions
+## Component contract
 
-## Architecture
-SigmaOS-renamer-bulk follows a SigmaOS-renamer-bulk pattern:
-- **SigmaOS-renamer-bulk Core**: Provides SigmaOS-renamer-bulk support, SigmaOS-renamer-bulk management, and SigmaOS-renamer-bulk tracking
-- **Management**: Supports SigmaOS-renamer-bulk management, SigmaOS-renamer-bulk configuration, and SigmaOS-renamer-bulk lifecycle
-- **Tracking**: Supports SigmaOS-renamer-bulk status, SigmaOS-renamer-bulk tracking, and SigmaOS-renamer-bulk lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-renamer-bulk configurations or unsupported SigmaOS-renamer-bulk types
+- See `COMPONENT.toml` for the machine-readable contract (`provides`, `depends_on`, maturity).
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-renamer-bulk by given configuration
-- Register a SigmaOS-renamer-bulk by given name
-- Get SigmaOS-renamer-bulk status and SigmaOS-renamer-bulk availability
-- Track SigmaOS-renamer-bulk management and SigmaOS-renamer-bulk tracking
-- Error types for SigmaOS-renamer-bulk failure scenarios or unsupported SigmaOS-renamer-bulk types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-renamer-bulk configuration
-2. **Act**: Execute the code under test (SigmaOS-renamer-bulk init, SigmaOS-renamer-bulk management)
-3. **Assert**: Verify the expected SigmaOS-renamer-bulk results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-renamer-bulk initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-renamer-bulk failure scenarios
-- Unit tests provided for SigmaOS-renamer-bulk management and configuration
-- Integration tests for full SigmaOS-renamer-bulk system with actual SigmaOS-renamer-bulk integration
+## Development & verification
 
-## TODO
-- Add support for additional SigmaOS-renamer-bulk types
-- Expand SigmaOS-renamer-bulk capabilities (SigmaOS-renamer-bulk features, SigmaOS-renamer-bulk configurations, SigmaOS-renamer-bulk tracking)
-- Add lifecycle features (SigmaOS-renamer-bulk tracking, SigmaOS-renamer-bulk lifecycle, SigmaOS-renamer-bulk propagation)
-- Create integration tests with actual SigmaOS-renamer-bulk systems and SigmaOS-renamer-bulk integration
-- Implement SigmaOS-renamer-bulk persistence and SigmaOS-renamer-bulk state management
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-renamer-bulk-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
