@@ -3,6 +3,6 @@ name = "sigmaos_renamer_bulk"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS renamer-bulk component"
+description = "Bulk regex renamer with live preview"
 
 [dependencies]
