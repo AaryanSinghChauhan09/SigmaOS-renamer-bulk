@@ -5,5 +5,9 @@ description = "Bulk regex renamer with live preview"
 contracts = ['bulk-renamer', 'regex-renamer', 'batch-file-editor']
 upstream_inspirations = ['https://github.com/linuxmint/bulky']
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "implemented"
