@@ -5,7 +5,7 @@ description = "Bulk regex renamer with live preview"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['bulk-renamer', 'regex-renamer', 'batch-file-editor']
-upstream_inspirations = ['https://github.com/linuxmint/bulky']
+upstream = ["https://github.com/linuxmint/bulky"]
 
 [contract]
 provides = []
