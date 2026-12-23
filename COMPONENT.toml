@@ -2,6 +2,7 @@
 name = "SigmaOS-renamer-bulk"
 tier = 4
 description = "Bulk regex renamer with live preview"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['bulk-renamer', 'regex-renamer', 'batch-file-editor']
 upstream_inspirations = ['https://github.com/linuxmint/bulky']
@@ -12,3 +13,4 @@ depends_on = ["SigmaOS-system"]
 
 [maturity]
 status = "Implemented"
+test_evidence = "component-ci workflow runs fmt/clippy/build/test"
